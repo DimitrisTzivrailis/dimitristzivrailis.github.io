@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dimitrios Tzivrailis</title>
+<meta name="claude:search" content="Personal website of Dimitrios Tzivrailis, ML and physics engineer. It has a portrait, PhD thesis, papers, experience, skills and contact links. White page with burgundy fields and a live lattice simulation in the header. Also: academic homepage, online CV.">
+<meta name="description" content="Dimitrios Tzivrailis, ML and physics engineer, PhD. Research papers and CV.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#181213);--ink:light-dark(#1b1516,#f3ebec);--soft:light-dark(#645659,#b9a9ac);--line:light-dark(#dccfd1,#43343a);--red:light-dark(#6b1f30,#ef9fae);--tint:light-dark(#f4ebec,#251a1d);--field:#6b1f30}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{line-height:1.08;text-wrap:balance}h2{font-size:clamp(32px,4.5vw,46px);letter-spacing:-.02em}h3{font-size:21px;line-height:1.25}
+a{color:var(--red);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px,calc((100vw - 1240px)/2))}
+.field{background:var(--field);color:#fff}.field a{color:#fff}.field :focus-visible{outline-color:#fff}
+.soft{color:var(--soft)}.links{display:flex;flex-wrap:wrap;gap:4px 24px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);min-height:min(88vh,780px)}
+.hero>div{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:20px 32px 40px max(5vw,20px,calc((100vw - 1240px)/2))}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(40px,5.6vw,68px);letter-spacing:-.035em}
+.hero section img{width:clamp(150px,17vw,220px);aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;margin-bottom:28px}
+.role{font-size:21px;color:var(--red);font-weight:500;margin:14px 0 18px}.lead{max-width:44ch;margin-bottom:14px}
+.hero figure{position:relative;background:var(--tint);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.hero figcaption{position:absolute;left:0;bottom:0;max-width:340px;background:var(--bg);padding:10px 16px 10px 14px;font-size:14px;line-height:1.4}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero>div{padding:12px 20px 28px;gap:32px}.hero figure{height:46vh;min-height:300px}}
+</style>
+<header class="hero" id="top">
+ <div>
+  <nav aria-label="Sections"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <section>
+   <img src="portrait.jpg" alt="Portrait of Dimitrios Tzivrailis">
+   <h1>Dimitrios Tzivrailis</h1>
+   <p class="role">ML &amp; physics engineer, PhD</p>
+   <p class="lead">I build deep-learning and simulation methods that make AI models of physical systems reliable, from the first idea to working GPU code.</p>
+   <p class="links"><a href="https://scholar.google.com/citations?user=a9oNjy8AAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/dimitrios-tzivrailis-9ab826215/">LinkedIn</a></p>
+  </section>
+ </div>
+ <figure><canvas id="lattice" width="150" height="190" role="img" aria-label="Burgundy and pale clusters of a two-dimensional Ising lattice"></canvas>
+ <figcaption>A 2D Ising lattice at its critical temperature, sampled in your browser with Metropolis Monte Carlo.</figcaption></figure>
+</header>
+
+<main>
+<style>
+.thesis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:20px 48px}.thesis h2{font-size:clamp(28px,3.7vw,42px);margin-bottom:18px}.thesis p{max-width:64ch}
+.paper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px 48px;padding:32px 0;border-top:1px solid var(--line)}.paper h3{font-size:25px;margin-bottom:8px}.paper p{max-width:66ch;margin-bottom:10px}
+#papers h2{margin-bottom:32px}
+@media(max-width:680px){.thesis,.paper{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band field thesis" id="research">
+ <div><h3>PhD thesis</h3><p>Université Paris-Saclay<br>CEA List and LPTMS<br>Defended 6 November 2026</p></div>
+ <div><h2>AI-Driven Monte Carlo Simulations with Learned Energy Surrogates: Uncertainty Quantification and Energy-Based Regularization</h2>
+ <p class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=a9oNjy8AAAAJ&amp;citation_for_view=a9oNjy8AAAAJ:9yKSN-GCB0IC">Thesis on Google Scholar</a></p></div>
+</section>
+<section class="band" id="papers">
+ <h2>Papers</h2>
+ <article class="paper"><p class="soft"><em>Physical Review E</em> 113, 055306<br>May 2026</p><div>
+  <h3>Uncertainty in AI-driven Monte Carlo simulations</h3><p class="soft">D. Tzivrailis, A. Rosso, E. Kawasaki</p>
+  <p>The Penalty Ensemble Method (PEM) uses a deep ensemble of convolutional networks to detect where a learned surrogate is unreliable, and penalises Monte Carlo moves there. It reduced sampling bias in all three physical regimes tested, including the critical point.</p>
+  <p class="links"><a href="https://doi.org/10.1103/6dxn-p9nt">doi.org/10.1103/6dxn-p9nt</a><a href="https://arxiv.org/abs/2506.14594">arXiv version</a></p></div></article>
+ <article class="paper"><p class="soft">arXiv:2606.31660<br>Preprint, 2026</p><div>
+  <h3>Contrastive Regularization of Machine Learning Potentials</h3><p class="soft">D. Tzivrailis, G. Sotiropoulos, A. Rosso, E. Kawasaki</p>
+  <p>CRMSE is a post-training step in which a graph neural network potential learns from the molecular-dynamics configurations it generates itself, with no new DFT data. On two rMD17 molecules it roughly halves the error on free-energy barriers, keeps energy and force errors within chemical accuracy, and keeps Langevin runs of up to 10 million steps stable.</p>
+  <p class="links"><a href="https://arxiv.org/abs/2606.31660">arxiv.org/abs/2606.31660</a><a href="https://doi.org/10.5281/zenodo.23371888">Code on Zenodo</a></p></div></article>
+</section>
+
+<style>
+#experience{background:var(--tint);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:40px 48px;align-items:start}
+.job{margin-bottom:32px}.job li{margin-top:10px;max-width:66ch}
+.cols{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px;border-top:1px solid var(--line);padding-top:40px}
+.cols h2{font-size:30px;margin-bottom:18px}.cols dt{font-weight:700}.cols dd{margin-bottom:14px}
+@media(max-width:680px){#experience,.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience">
+ <h2>Experience</h2>
+ <div>
+  <div class="job"><h3>ML–Physics Research Engineer (PhD)</h3><p class="soft">CEA List, Université Paris-Saclay, with LPTMS. Sept. 2023 to Nov. 2026</p>
+   <ul><li>Wrote and ran all research code end to end in Python and PyTorch on SLURM GPU clusters, versioned with Git.</li>
+   <li>Co-supervised a Master’s intern through to a co-authored paper.</li>
+   <li>Gave talks in 2025 at the UQ4ML/COMETA workshop, GDR IASIS (CNRS) and the Workshop on Mathematical Foundations of AI (Paris-Saclay).</li></ul></div>
+  <div class="job"><h3>Research Intern, Physics Simulation</h3><p class="soft">LPTMS, Université Paris-Saclay. Apr. to Jul. 2023</p>
+   <ul><li>Wrote numerical simulations in Python of a quantum fluid of light, based on the Gross–Pitaevskii equation.</li></ul></div></div>
+ <div class="cols">
+  <div><h2>Education</h2><dl><dt>PhD, ML &amp; Statistical Physics</dt><dd>Université Paris-Saclay (CEA List / LPTMS), 2023–2026</dd><dt>MSc, Physics of Complex Systems</dt><dd>Sorbonne Université / Paris-Saclay / Paris Cité, 2022–2023<br>Franco-Hellenic Excellence Scholarship</dd><dt>BSc, Physics</dt><dd>National and Kapodistrian University of Athens, 2016–2021</dd></dl></div>
+  <div><h2>Skills</h2><dl><dt>Machine learning</dt><dd>Deep learning, GNNs, CNNs, deep ensembles, uncertainty quantification, generative and energy-based models</dd><dt>Simulation</dt><dd>Molecular dynamics, Monte Carlo and Langevin sampling, machine-learned interatomic potentials, DFT data</dd><dt>Programming and engineering</dt><dd>Python, PyTorch, JAX, C, MATLAB, Git, Linux, SLURM / HPC, GPU computing</dd><dt>Languages</dt><dd>Greek (native), English (C2), French (B1)</dd></dl></div>
+ </div>
+</section>
+</main>
+
+<style>footer h2{margin-bottom:16px}.mail{font-size:clamp(20px,3.4vw,34px);font-weight:500;overflow-wrap:anywhere}footer .links{margin-top:20px}</style>
+<footer class="band field" id="contact">
+ <h2>Contact</h2>
+ <p><a class="mail" href="mailto:dimitris4tziv@gmail.com">dimitris4tziv@gmail.com</a></p><p>Villejuif, France</p>
+ <p class="links"><a href="https://www.linkedin.com/in/dimitrios-tzivrailis-9ab826215/">LinkedIn</a><a href="https://scholar.google.com/citations?user=a9oNjy8AAAAJ">Google Scholar</a><a href="#top">Back to top</a></p>
+</footer>
+
+<script>
+{
+// 2D Ising model, J = kB = 1, periodic boundaries, Metropolis at Tc = 2 / ln(1 + sqrt 2)
+const c=document.getElementById('lattice'),x=c.getContext('2d'),W=c.width,H=c.height,N=W*H,T=2/Math.log(1+Math.SQRT2);
+const s=new Int8Array(N).map(()=>Math.random()<.5?1:-1),acc=[1,0,Math.exp(-4/T),0,Math.exp(-8/T)],im=x.createImageData(W,H);
+const sweep=n=>{for(let k=n*N;k--;){const i=Math.random()*N|0,a=i%W,r=i-a;
+ const h=s[i]*(s[r+(a+1)%W]+s[r+(a+W-1)%W]+s[(i+W)%N]+s[(i+N-W)%N]);if(h<=0||Math.random()<acc[h])s[i]=-s[i]}};
+const draw=()=>{for(let i=0;i<N;i++){const j=4*i;im.data[j]=107;im.data[j+1]=31;im.data[j+2]=48;im.data[j+3]=s[i]>0?255:0}x.putImageData(im,0,0)};
+sweep(250);draw();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let seen=true,last=0;
+ const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(c);
+ const tick=t=>{if(seen&&t-last>90){last=t;sweep(1);draw()}requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+}
+</script>
+</body></html>
